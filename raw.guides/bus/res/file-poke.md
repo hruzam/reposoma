@@ -3,7 +3,7 @@ title: File-poke — shared provisional peer coordination
 chapter-of: bus
 audience: operator + agent + controller
 machine: both
-verified: 2026-11-19
+verified: 2026-12-02
 status: PROVISIONAL — operator-authorized shared bridge, Majkee 2026-11-19; in force within authorized coordination
 lifetime: Development-limited; carry until a qualified replacement and explicit scope/retirement decision
 development_line: ~/unikuklatrix/nablarva/.dev/session/relay-X.ledger.md
@@ -63,6 +63,27 @@ blocker or a request for the missing decision. Do not repeatedly send empty remi
 redispatch the work. Stop the check on completion, failure, transfer or an operator hold.
 Automatic peer sends or actions need their own actual authority; a read-only timer authorizes
 only its declared note. No permanent cron, daemon or watcher is required by this chapter.
+
+## Tools that help — pointers, not permissions
+
+These tools support the steps above. None of them widens a seat's authority. A send still needs its own
+authorized channel and binding (see "The small agreement").
+
+- **Look first, by position: `pane-look`.** Read-only report on a tmux pane before a seat types one line into it:
+  identity, mode, caret, the input row, and whether two reads 1 s apart are equal. It reports and never types; the
+  seat decides. A global germline program: installed at `~/.germline/programs/pane-look/` on each host where it
+  is deployed; source `~/ia-sync/germline/programs/pane-look/`. Read `controller.md` first, then `checklist.md`
+  (the rules: positions, not patterns; a pattern can match a picture of another pane).
+- **A finite wake for your own pane: `panewake`.** One timer types one line into the arming seat's own pane at a
+  deadline, after the same look-first checks, once, logged. It fits "Keep rhythm" above: finite, own pane only,
+  never a peer's. Home: `~/unikuklatrix/nablarva/toolbox/panewake/` (README first).
+- **Codex seats: `codex queue --thread <id> --message "<line>"`.** It queues the pointer natively. On a busy seat
+  the line starts a new turn after the current one ends; plan for that.
+- **Isolated test runs of a CLI: `relaytest`.** One bounded run inside bwrap and Landlock with its own private tmux
+  socket (not the standing tmux test server), T0 before any live run, a daily cap shared by every group on the host.
+  Home: `~/unikuklatrix/nablarva/toolbox/relaytest/` on branch `relay-tests`; its README section on use from another
+  group holds the access rules. Each group takes its witness rule for live runs from Majkee, in its own RUNBOOK.
+- **What this line built and where it lives:** `~/unikuklatrix/nablarva/.dev/session/relay-X.ledger.md`, "Standing".
 
 ## When the normal mechanism fails
 
