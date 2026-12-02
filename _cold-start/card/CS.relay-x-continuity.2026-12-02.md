@@ -36,7 +36,8 @@ after Majkee runs `/clear`.
 3. **03 forks:** what waits for Majkee's word, with a box each.
 4. **04 tasks:** one checklist per participant, in order. Nothing in it is dispatched yet.
 5. **05 testing-line map:** where every piece of the testing line lives, and what is still at risk.
-6. **06 ledger split:** a draft of Majkee's ideas, for you and Houston.
+6. **06 ledger shape:** Majkee's original intent for the ledger (frontmatter as navigation; A open, B line property,
+   C stop tag, D history), as a draft for you and Houston.
 
 Open the ledger and the decision file only when a file sends you there. Each support file stays under 200 lines;
 keep it so when you tick boxes.
@@ -55,6 +56,33 @@ Read them after the six files, one at a time, if a gap remains.
    output goes to you. Solved items move to `## Solved`; orphans go into the next scope → `04.tasks.md` step 2.
 3. **The testing line must not be lost.** Two pieces are at risk: the map page that exists only on home (fork F1),
    and the test tool that is still not on `core` (fork B1) → `05.testing-line-map.md`.
+
+## If you need more (the head's own check: what its successor may lack)
+
+**How Majkee works with the head:**
+- English is his second language. Write plain, short sentences, without ceremony.
+- He prefers files over chat.
+- His live word is the gavel. Record it verbatim as the next decision block before you act on it.
+
+**Who holds context you lack:**
+
+| Topic | Colleague |
+|---|---|
+| Relaytest code, the merge scripts, the `~/.remote` harvest | dev-trajectory (%107) |
+| The vault operation, private-copy on its branch | dev-cartan (%102) |
+| The loss map of the close | audit2 (%103) |
+| Germline, instructions, deploy | the germline engineer (%70) |
+| The shared engine and Majkee's HELP | harness-claude (%112) |
+| Hosts | codex-rag (%114) |
+| Commits | the controller (%59) |
+
+Their seats may have been cleared, so ask them to read their own returns in `relay-X3-tests/_bus/`.
+
+**Chronology:** the `in_flight` lines of `relay-X3-tests/STATUS.md`, newest on top, one per step.
+
+**Last resort, the old head's transcript:**
+`~/.claude/projects/-home-hruzam-unikuklatrix-nablarva/4983b4d5-b039-4df6-b99f-43fce35c7d47.jsonl`. It is large. Grep it for a
+keyword; never read it whole. `/session-resume` helps.
 
 ## First step
 
