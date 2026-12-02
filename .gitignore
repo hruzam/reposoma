@@ -17,3 +17,6 @@
 __pycache__/
 
 .codex/
+
+# operator vault (L22′, 2026-12-02): out of Git; home is canonical and refills the other hosts privately
+.majkee/
