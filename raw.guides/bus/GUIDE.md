@@ -18,6 +18,7 @@ verified: 2026-11-19
 ## Manifest
 
 - `res/file-poke.md` · chapter · PROVISIONAL, development-limited, Majkee 2026-11-19 — shared file-first coordination, completion feedback and bounded check-ins; includes carry-forward and retirement responsibility
+- `res/carriers.md` · chapter · DRAFT, Majkee 2026-12-04 — the carrier practice under file-poke: look, send one pointer line (Claude typed, Codex queued), watch the return file, record, commit through the committer (with a staged-diff scan), privacy on public repos, the card holds its team
 
 ## What _bus is
 
@@ -55,6 +56,7 @@ claim was read or verified; only the VERDICT closes that edge.
 ## File ownership and cycle economy
 
 1. **Single writer per file.** Never edit another seat's POINT, RETURN, or VERDICT.
+   One exception: a head's dated privacy-redaction note, original kept privately (`res/carriers.md` §4).
 2. **One file per direction per cycle.** Amend before handing off; after handoff, correction is
    a new numbered cycle, not a second RETURN or a suffix swarm.
 3. **No file per step.** Commands and observations are fields inside one RETURN.
