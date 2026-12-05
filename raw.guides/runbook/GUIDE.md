@@ -165,6 +165,15 @@ A cSharp coordinating independent full CLI sessions in one decision uses
 - `0` — the master prompt. The seat that owns the session.
 - `N` — one per additional seat. Each agent reads its own numbered part plus the shared rules.
 
+**What the wake carries** *(majkee 2026-12-05)*. A seat's prompt + the shared rules + STATUS carry what it needs for
+its first safe step: who it is, what is live, what it must never do, and the step itself. Everything else is reached
+by a pointer tied to an operation, "read X before Y", and is not loaded by default (read tags:
+`raw.guides/guide-writing/res/navigation.md`). A read needed for the first safe step is a prerequisite and counts in
+the measured wake reading; a later operation's read stays required and counts as that later work. History enters
+a wake as one line pointing to indexed navigation (e.g. a project's `docs/<slug>`), never as the history itself. A
+measured size is a **check, not a cage**: nablarva's wake test (2026-12) measures against about 5,000 tokens of project
+reading, a local example to measure against, never a rule.
+
 Every prompt is copy-pasteable: **absolute paths, no assumed working directory.** When two
 seats run from different roots this is not optional — a relative path silently resolves against
 the wrong tree.

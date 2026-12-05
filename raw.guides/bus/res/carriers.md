@@ -4,7 +4,16 @@ chapter-of: bus
 audience: operator + agent + controller
 machine: both
 verified: 2026-12-04
-status: DRAFT — Majkee 2026-12-04 ("carriers chapter yes"); audited by the other vendor; not yet committed
+status: DRAFT — Majkee 2026-12-04 ("carriers chapter yes"); audited by the other vendor; committed 2026-12-04
+nav:
+  - {at: "# Carriers — how a pointer reaches a seat, and what the head records and commits", read: wake}
+  - {at: "## 1 · Look before you type", read: "before: typing into a pane"}
+  - {at: "## 2 · Send one pointer line", read: "before: sending a pointer"}
+  - {at: "## 3 · Watch the return file, not the pane", read: "before: waiting on a return"}
+  - {at: "## 4 · Record", read: "before: writing the bus, the poke log, a decision block or STATUS"}
+  - {at: "## 5 · Commit through the committer", read: "before: commit or push"}
+  - {at: "## 6 · Privacy on public repos", read: "before: writing to a public repo or a public file"}
+  - {at: "## 7 · The card holds its team (Majkee agreed, 2026-12-04)", read: "before: pairing two seats"}
 ---
 
 # Carriers — how a pointer reaches a seat, and what the head records and commits

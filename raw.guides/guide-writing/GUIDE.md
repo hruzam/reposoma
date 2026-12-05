@@ -16,6 +16,7 @@ _The full manual behind the `/guide` skill's 3-line writer law. Gaveled by majke
 ## Manifest
 
 - `res/slug-directories.md` · chapter · GAVELED 2026-09-04 — codified slug side-directory taxonomy
+- `res/navigation.md` · chapter · DRAFT, Majkee 2026-12-05 — optional frontmatter `nav:` map with read tags (`wake` · `before:` · `ask-first` · `on-order`) for documents not read whole
 
 ## The law
 

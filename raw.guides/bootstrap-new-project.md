@@ -1,5 +1,5 @@
 ---
-verified: 2026-10-08
+verified: 2026-12-05
 half_life_days: 90
 ---
 
@@ -13,9 +13,9 @@ half_life_days: 90
 > team, smallest-first.
 
 ## Step 0 — mount and read state
-Mount the temple as your global RAG. Read, in order: the project's `PROJECT.yaml` (the contract —
-the one file you may assume exists) and its clean `pulse.md`. Do not scan the codebase; read the
-contract's `docs.*` pointers.
+Mount the temple as your global RAG. If the project has an AGENTS.md, wake by its read order (the
+default sequence: `raw.guides/project-base-pattern/GUIDE.md`). A brand-new project has only its
+contract: read `PROJECT.yaml` and follow its `docs.*` pointers. Do not scan the codebase.
 
 ## CLAUDE.md budget (before you write anything)
 
@@ -40,8 +40,9 @@ temple's conservative engineering judgment, not officially mandated.*
 *2026-10-08 additions (memory docs, live): a CLAUDE.md over 4 MiB is skipped entirely; a warning fires when the combined size of all loaded CLAUDE.md files exceeds a combined limit; `AGENTS.md` is read natively (v2.1.277) only when no `CLAUDE.md`/`CLAUDE.local.md` exists at or above the working dir, controllable by `instructionFiles` (`claude-md-or-agents-md` default · `claude-md-and-agents-md` · `claude-md` · `managed-only`; user/managed settings only); auto-memory notes carry `type: user|feedback|project|reference`. MEMORY.md limit re-confirmed: first 200 lines or 25KB. NOT re-checked: `agentctl` / `agentctl materialize` status (Step 3).*
 
 ## Step 1 — start with the four seats (doctrine §6)
-**architect + challenger + researcher + implementer.** Plus a plan file, a flag/decisions ledger,
-one compile-down gate, one adversarial pass before each lock. Do **not** pre-grant domain seats.
+**architect + challenger + researcher + implementer.** Plus a flag/decisions ledger, one
+compile-down gate, one adversarial pass before each lock. Do **not** pre-grant domain seats. No
+standing plan file by default (Step 5).
 
 ## Step 2 — write the contract
 `PROJECT.yaml` (schema in `tools/agentctl.spec.md`): capability names not stack names, the verbs
@@ -59,12 +60,16 @@ researcher, a deterministic-vs-agentive tool-builder split, a human-facing surfa
 orchestrator and any multi-group split the same way: only at measured volume.
 
 ## Step 5 — keep the record
-Per project: `plan` (what we're doing) · `flag`/`decisions` (what's locked) · `pulse` (volatile).
+Per project: `flag`/`decisions` (what's locked) · `pulse` (only a router: active session slug, gate,
+STATUS path). Per session: `RUNBOOK.md` + `STATUS.md` (the fixed part, the live position;
+`raw.guides/runbook/GUIDE.md`). Continuity lives in ledgers and other process files, not in pulse.
+No standing plan file by default; a project may run one as an experiment.
 Lock the convergence; leave unverified mechanism conditional. Challenge before every lock.
 
 ## Optional patterns (earn before adding)
 
-**Session continuity** — for projects that use a dev journal (`.dev/session/`): add
+**Session continuity** — first the session pair (RUNBOOK + STATUS, no journal: `raw.guides/runbook/GUIDE.md`).
+Legacy, for projects that still use a dev journal (`.dev/session/`): add
 `session-handoff` + `track` skills to `.claude/skills/` (reference implementation: `fantasyobchod/.claude/skills/`).
 For journal-free session recovery in any project, the global `/session-resume` skill derives the
 project from CWD and asks before reading — no journal dependency, no hardcoded paths.
