@@ -3,15 +3,15 @@ title: Project topology — the two repo shapes (flat default · sync/deploy twi
 scope: project-topology
 audience: operator + agent + builder
 machine: both
-verified: 2026-09-02
+verified: 2026-12-05
 ---
 
 # Project topology — which shape a project takes, and why
 
 _Serves `raw.canon/canon.project-topology.md` (the rule of record). Canon holds the
 mandate; this guide holds the two templates and the reasoning. Drafted by @Atlas
-2026-09-02 from majkee's ruling (nablarva unification, same day). Canon amendment
-pending gavel._
+2026-09-02 from majkee's ruling (nablarva unification, same day). Canon amended
+2026-09-02 (majkee gavel)._
 
 ## When I reach for this
 
@@ -19,8 +19,9 @@ pending gavel._
   template. Ten minutes, one decision.
 - **Auditing an existing pair** (`<project>/` + `<project>.devenv/`) → the rule tells you
   whether the twin still earns its keep; `flat.md §Migration` is the collapse recipe.
-- **Reading a project you don't know** → its `PROJECT.yaml` `harness.shape:` names the
-  chapter that explains its git behaviour.
+- **Reading a project you don't know** → wake by its `AGENTS.md` read order first
+  (`raw.guides/project-base-pattern/GUIDE.md`). For its git behaviour, `PROJECT.yaml`
+  `harness.shape:` names the chapter.
 
 ## The rule
 

@@ -7,6 +7,16 @@ chapter-of: project-topology
 
 One repo carries code **and** harness. Cross-host = `git pull`. No transport scripts.
 
+## Shared tree — read before any command in this chapter
+
+When several seats work in one tree (agents, or a human and agents), the project's rules
+name who commits, and every commit goes through that seat by
+`raw.guides/bus/res/carriers.md` §5 (named paths, the scan, `git pull --ff-only`). In a
+shared tree: no rebase, force or amend; no `git add -A` or other broad staging; never
+commit or stash another seat's or another session's work. The commands below are solo
+examples: use them only where the project's own rules allow them. "Solo" does not lift
+a no-rebase rule that applies.
+
 ## Layout
 
 ```
@@ -14,6 +24,7 @@ One repo carries code **and** harness. Cross-host = `git pull`. No transport scr
 ├── AGENTS.md · CLAUDE.md (@AGENTS.md) · GEMINI.md   ← tracked
 ├── .claude/   rules/ skills/ agents/ hooks/ settings.json   ← tracked
 ├── .dev/      PROJECT.yaml flag.md pulse.md session/ _mail/ …   ← tracked
+│              session/<program>-<NN>-<phase>/ = RUNBOOK.md + STATUS.md (the mandatory session pair)
 ├── .gitignore ← hygiene only (below)
 └── <code>
 ```
@@ -62,11 +73,15 @@ harness:
 ```
 ## Repo shape
 Flat single repo (`raw.guides/project-topology/flat.md`). Harness + code in one git
-home; cross-host = `git pull --rebase` / `git push` on `core`. Parallel or risky work:
-`git worktree add ../<project>-<topic> -b dev/<topic>` — never a second clone.
+home on `core`; cross-host = git. Who commits, and how: <this project's committer
+rule>. Parallel or risky work: `git worktree add ../<project>-<topic> -b dev/<topic>`
+— never a second clone.
 ```
 
 ## Cross-host operations
+
+A solo example: one writer, one tree, where the project's rules allow it. Shared tree:
+§Shared tree above.
 
 | do | command |
 |---|---|
@@ -76,9 +91,12 @@ home; cross-host = `git pull --rebase` / `git push` on `core`. Parallel or risky
 | dirty tree on arrival | it is yours from last time — commit or stash, then pull |
 
 There is no "deploy" step. There is no "sync" step. `$MACHINE_NAME` in the commit line
-is the only provenance you need (decision 0003).
+is the only provenance you need (decision 0003). In a shared tree a dirty tree may hold
+another seat's or another session's work: leave it, and ask.
 
 ## Migration — twin → flat (the recipe that ran twice, 2026-09-02)
+
+A historical solo recipe. In a shared tree, §Shared tree above applies to every step.
 
 1. **Verify live wins:** `diff -rq <p>.devenv/dev <p>/.dev` and `…/claude <p>/.claude`.
    Expect zero content diffs (live had already won every sync). Anything *only in the

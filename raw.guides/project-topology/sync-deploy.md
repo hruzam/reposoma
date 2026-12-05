@@ -41,6 +41,10 @@ GEMINI.md
 
 ## The cycle — every host change, both directions
 
+A solo example, where the project's rules allow it. In a shared tree, `flat.md` §Shared
+tree applies to both repos: the committer, no rebase, force or amend, no broad staging,
+never another seat's work.
+
 ```
 arrive:  cd <p>.devenv && git pull --rebase origin core && bash deploy.sh
 leave:   cd <p>.devenv && git pull --rebase origin core && bash sync.sh \
@@ -81,4 +85,4 @@ Neither → `flat.md`.
 
 Precedents that wrote the shape: fantasyobchod · psdvsSys · freya · applications-in-common
 (2026-06/07). Canon of record: `raw.canon/canon.project-topology.md` (gaveled
-2026-07-14, amendment 2026-09-02 pending).
+2026-07-14, amended 2026-09-02).
