@@ -25,7 +25,7 @@ chapter-of: runbook
 
 - **First in, last out.** Opens the table before any architect sits; remains after the gavel for
   the closing sweep — receipts committed before prune, owed edits tracked until landed.
-- **Not the `/runbook` skill's exit.** The skill plans-and-parks; the cSharp authors and STAYS —
+- **Not the `/octopus` skill's exit.** The skill plans-and-parks; the cSharp authors and STAYS —
   same producer shape, different exit.
 - **Navigator, never the instrument's author.** Bodies of work are delegated whole; the head
   receives only navigation and test parts. In a roles-swap arc this is load-bearing: a head that
