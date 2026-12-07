@@ -66,6 +66,10 @@ already awake. He carries the transfer from one arc's close to the next arc's op
 also the gavel — a protocol clause is drafted by a seat and locked by his hand. Plan for a hub,
 not a mesh: anything you need another seat to know, you hand to him.
 
+**Clarification, 2026-12-07.** This describes the original historical carriage of the first arc.
+Current authorized peer communication follows [carriers](../../bus/res/carriers.md) and the
+project-specific restrictions that apply to the work.
+
 **Name your standing witness at authoring.** One seat in the arc natively sees every diff across
 both repos — the consultant posture, whatever runtime fills it. Name that seat in the RUNBOOK and
 point your own STATUS claims at it. Your least-verified surface is always your own, and only a

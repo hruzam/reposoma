@@ -192,9 +192,13 @@ customer data under contract.
 
 ## 7 · The card holds its team (Majkee agreed, 2026-12-04)
 
-- **One small group per session:** a head, an executor, an auditor of the other vendor, a controller. Shared seats
-  join by POINT. One-shot work goes to subagents.
-- **A task card names its pair:** an executor and an auditor. The head navigates; it does not carry each round.
+**Reconciled 2026-12-07 with roster.** Choose the task-shaped composition in [roster](../../runbook/res/roster.md). The work it governs still names an
+executor, an independent other-vendor review where applicable, and a committer when it needs Git effects; these are
+functions, not a requirement for four separately awake CLIs. Shared seats join by POINT. One-shot work goes to
+subagents.
+
+**A task card names its pair:** an executor and an auditor. The head navigates; it does not carry each round.
+
 - **The pair loops directly.** The auditor sends findings straight to the executor, not through the head; the
   executor fixes; the auditor rechecks. The card names the round limit (three worked). Then the auditor returns to
   the head **once**: PASS, or STOP with what is still open.

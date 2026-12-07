@@ -18,6 +18,7 @@ status_owner: <one declared participant>
 ## Fixed facts
 
 - <Settled fact that every participant may rely on.>
+<!-- Optional static roster/grant pointer for a multi-seat task: <absolute path> — <why this task reads it before choosing or routing seats>. Do not put mutable presence or an empty roster here. -->
 
 ## prompt-0 — <seat>
 

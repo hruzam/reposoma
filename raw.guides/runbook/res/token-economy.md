@@ -9,6 +9,9 @@ chapter-of: runbook
 `status: DRAFT — awaiting majkee gavel (authored 2026-09-03, session roster-reform-01-triad, from Oraculum's 2026-09-02 proposal + the measured corpus)`
 `source of truth for the numbers: raw.research/capabilities-economy-hygiene.claude.md — this chapter points, never re-argues. Cross-check there only when a number here looks stale.`
 
+For task composition and routing, read [roster](roster.md). This chapter remains DRAFT: its figures are historical
+measurements, not default current savings, and it does not mandate delegating every command.
+
 ## Delegation shape — one head, graded executors
 
 A session has **one head** — the seat named in the RUNBOOK's `participant` list as `status_owner` —

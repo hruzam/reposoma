@@ -27,6 +27,7 @@ verified: 2026-11-19
 - `res/fanout-turns.md` · chapter · GAVELED 2026-09-05 — full-session fan-out, coordination join, and cold recovery
 - `res/presence-board.md` · chapter · GAVELED 2026-09-09 — advisory cross-session attachment records and detach boundary
 - `res/research.md` · chapter · GAVELED 2026-09-03 — big-scope pre-RUNBOOK research gate
+- `res/roster.md` · chapter · RELEASED 2026-12-07 — Majkee; task-shaped seat composition, routing, grants, and checks
 - `res/token-economy.md` · chapter · DRAFT — delegation shape and spend record
 - `ast/` · static copy assets — `RUNBOOK.template.txt`; inert authoring source, never a session bed
 - `raw/` · collected runbook substrate reached only by explicit path; not served by the resolver
@@ -159,6 +160,9 @@ design.
 A cSharp coordinating independent full CLI sessions in one decision uses
 `res/fanout-turns.md`; ordinary in-window subagent delegation remains governed by
 `res/token-economy.md`.
+
+Before choosing or linking living seats, read `res/roster.md`; it points to the task's
+actual grants and carrier rules rather than replacing them.
 
 **`prompt-0`, `prompt-<N>`**
 
