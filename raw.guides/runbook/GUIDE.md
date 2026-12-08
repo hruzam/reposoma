@@ -3,7 +3,7 @@ title: RUNBOOK builder — the session launcher
 scope: runbook
 audience: agent + operator + builder
 machine: both
-verified: 2026-11-19
+verified: 2026-12-08
 ---
 
 # RUNBOOK builder — the session launcher
@@ -41,7 +41,8 @@ It is not a plan, not a log, and not a state file. Everything the RUNBOOK says s
 the whole session. The moment a file needs updating as work proceeds, it is `STATUS.md`, not a
 RUNBOOK. For the same reason the RUNBOOK carries **no `state:` field** — a mutable field in a
 read-once file is a second state surface. Lifecycle is positional: outside an owning session
-folder = inert authoring material, in the session folder = live, retired = closed. The live
+folder = inert authoring material, in the session folder and routed from the project's `pulse.md`
+= live, taken off the router = closed (the folder itself stays — §On gate closure). The live
 position lives in `STATUS.md` alone.
 
 ## The rule that delimits a session
@@ -49,8 +50,8 @@ position lives in `STATUS.md` alone.
 > **One session = one gate.**
 
 The gate is the single condition that closes the session. When it is met, the session dies and
-its folder is retired — deregistered and gitignored, not deleted. If a scope has no gate, it is a
-**task inside** a session, not a session.
+its folder is retired — taken off the `pulse.md` router and kept where it is, in Git; not deleted,
+untracked or ignored. If a scope has no gate, it is a **task inside** a session, not a session.
 
 If the gate *changes* mid-flight: the session dies and a numbered sibling opens with the new
 gate. Same law — a session never mutates its own gate.
@@ -237,12 +238,15 @@ facts — move verbatim to `<project>/.dev/observations/<slug>.<seat>.<date>.md`
 header (source path · preservation commit · promoter). Retire REFUSES while any such file is
 still in the bed: the head runs the check and a FAIL holds the retire. This completes
 `res/csharp-head-protocol.md` §4 (that manifest classifies by work-value; this names the class it
-lets fall through). Then **retire, do not delete** (gaveled majkee 2026-11-22): remove the session
-from `pulse.md`'s router line, `git rm -r --cached session/<name>/` to deregister it from the tree
-while the files stay on disk, and append `session/<name>/` to the project's `.gitignore`. History
-of what mattered already lives in git (promoted survivors) and in `.dev/observations/`; the retired
-bed is a cold local copy on each machine, recalled only in special cases by a small tailnet/SSH
-move between machines — never re-tracked wholesale.
+lets fall through). Then **retire, and keep the bed** (Majkee 2026-12-07: *"This is stale
+approach, collection of experiences yes"* — nablarva `.dev/session/eSharp/` decisions record §20;
+all projects, his word to the guides seat 2026-12-08): write STATUS's closing snapshot
+(`raw.guides/status/GUIDE.md` §The closing snapshot — `next: none — gate closed <date>`), remove
+the session from `pulse.md`'s router line, and leave `session/<name>/` where it is, in Git. Do not delete it, `git rm --cached` it, or
+add it to the project's `.gitignore`. Private files stay out of Git as before
+([carriers §6](../bus/res/carriers.md)). This supersedes the untrack-and-ignore half of "retire, do
+not delete" (gaveled majkee 2026-11-22); its no-delete half stands. Beds already untracked under
+that rule are not ordered back by this guide; that stays with each owning head.
 When the closure promoted ≥1 observation file, the closing head spawns **@agol once** (bounded:
 read `<project>/.dev/observations/*`, return patterns across sessions + candidate improvements to
 guides / skills / regimes; no verdict shape) → `.dev/observations/harvest.<date>.agol.md`; its

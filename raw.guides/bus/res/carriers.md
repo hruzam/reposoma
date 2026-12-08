@@ -3,7 +3,7 @@ title: Carriers — look, send one pointer line, watch the return file, record, 
 chapter-of: bus
 audience: operator + agent + controller
 machine: both
-verified: 2026-12-04
+verified: 2026-12-08
 status: DRAFT — Majkee 2026-12-04 ("carriers chapter yes"); audited by the other vendor; committed 2026-12-04
 nav:
   - {at: "# Carriers — how a pointer reaches a seat, and what the head records and commits", read: wake}

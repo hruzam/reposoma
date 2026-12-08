@@ -3,7 +3,7 @@ title: STATUS builder — the session's bounded recovery snapshot
 scope: status
 audience: agent + operator + builder
 machine: both
-verified: 2026-09-05
+verified: 2026-12-08
 ---
 
 # STATUS builder — the session's bounded recovery snapshot
@@ -18,7 +18,8 @@ verified: 2026-09-05
 
 **`STATUS.md` is the sole doing-state for one session gate.** It says what is observably true
 now, what may have been interrupted, and the one action that advances the gate next. It is read
-throughout the session and dies when the gate closes.
+throughout the session; when the gate closes it stops being doing-state and is left in its
+closing snapshot (§The closing snapshot).
 
 The authority boundary with project `pulse.md` and the one-session-one-gate law live in
 `raw.guides/runbook/GUIDE.md`. Point there; do not reproduce a second authority model here.
@@ -75,7 +76,8 @@ expected: <observable result that proves next succeeded>
 
 `worktree:` names dirty paths, not merely “dirty.” `checkpoint:` is one current safe edge, not a
 `Done` section. `in_flight:` describes uncertainty honestly; do not convert “unknown” into
-“probably completed.” `expected:` is evidence the next writer can check, not an intention.
+“probably completed.” `expected:` is evidence the next writer can check, not an intention. The
+one exception to `next:` and `expected:` is the closing snapshot (§The closing snapshot).
 
 ### Optional full-session fan-out fields
 
@@ -106,6 +108,29 @@ After the action:
 
 An update is not complete while STATUS describes an action that has already crossed its
 verification edge.
+
+## The closing snapshot
+
+A closed bed stays in its folder and in Git (runbook GUIDE §On gate closure), so its STATUS
+outlives the gate and is still read: by the session browser, by a fresh agent, on both hosts. Its
+last rewrite must say plainly that it is no longer a live position (Majkee 2026-12-08). Before
+the session leaves the `pulse.md` router, the closing head rewrites the whole snapshot once more:
+
+```yaml
+checkpoint: <the closing evidence — commit or durable pointer>
+in_flight: none
+recovery_probe: <read-only check that the project's pulse.md router no longer names this session; absent = closed as stated, present = closure incomplete>
+holds: none
+next: none — gate closed <YYYY-MM-DD>
+expected: none
+```
+
+`updated:`, `writer:`, `host:`, `worktree:` and `gate:` keep their ordinary meaning. `delegated:`
+and `join_when:` are absent: no turn is open at closure. A hold that is still true after the gate
+is not a STATUS line; by the seam test it moves to `flag.md` or the router first. This is the only
+`next:` that is not an action, and nothing is written to STATUS after it. A bed closed before
+2026-12-08 has no closing snapshot: its last `next:` is stale, and the router, not its STATUS,
+says it is closed.
 
 ## Replacement law
 
@@ -166,7 +191,8 @@ must remain safe when a tired operator writes directly into STATUS or nowhere at
 ## Style laws
 
 - Present tense. Narratives and completed-task lists do not belong here.
-- One `next:` and one matching `expected:`. A list of next actions is a plan.
+- One `next:` and one matching `expected:`. A list of next actions is a plan. The closing
+  snapshot's `next: none — gate closed <date>` is the one `next:` that is not an action.
 - `gate:` is verbatim from RUNBOOK. If it changes, the session closes and a sibling opens.
 - Every command is copy-pasteable: absolute path, no assumed working directory.
 - Name human ownership plainly. A hidden human dependency gets planned around.

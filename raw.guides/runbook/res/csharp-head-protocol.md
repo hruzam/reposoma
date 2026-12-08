@@ -24,7 +24,7 @@ chapter-of: runbook
 ## What distinguishes it
 
 - **First in, last out.** Opens the table before any architect sits; remains after the gavel for
-  the closing sweep — receipts committed before prune, owed edits tracked until landed.
+  the closing sweep — receipts committed before retire, owed edits tracked until landed.
 - **Not the `/octopus` skill's exit.** The skill plans-and-parks; the cSharp authors and STAYS —
   same producer shape, different exit.
 - **Navigator, never the instrument's author.** Bodies of work are delegated whole; the head
@@ -40,7 +40,7 @@ chapter-of: runbook
 2. A RETURN that exists only in chat closes nothing. Files first, then the word.
 3. Never cite `_mail/*/inbox/` in durable artifacts — mail is consumed; the guard will refuse
    the commit and be right. Durable evidence → the bed, or the temple's evidence home.
-4. Before any prune: an explicit promotion manifest listing EVERY `raw/` keeper. Session-process files (observations · issues · support · notes) are keepers too — they go to `<project>/.dev/observations/` and the prune refuses while they remain (GUIDE §On gate closure, gaveled 2026-10-07).
+4. Before retire: an explicit promotion manifest listing EVERY `raw/` keeper. Session-process files (observations · issues · support · notes) are keepers too — they go to `<project>/.dev/observations/` and the retire refuses while they remain (GUIDE §On gate closure, gaveled 2026-10-07; the bed itself is no longer pruned, Majkee 2026-12-07).
 
 ## The transfer ritual
 

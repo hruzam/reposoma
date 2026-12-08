@@ -72,10 +72,15 @@ everywhere: text wraps, never scrolls sideways.
 - **Gate glyphs are observational presence facts, nothing more.** `→` means "a
   STATUS file exists" — it promises neither activity nor an unmet gate; `!` means
   "in_flight: is not canonical none" — not proof of live work. The browser never
-  claims or infers closure: finished-means-pruned stands (a closure-receipt
-  proposal was declined law-side, bus POINT 34, 2026-09-10 — reopenable on
-  concrete need). Reach the STATUS and cited closing evidence yourself; the
-  glyph only tells you the file is there to reach.
+  claims or infers closure. It lists every bed folder under its root (`load_beds`:
+  no Git, no `pulse.md`), so a retired bed stays listed with its glyph and its last
+  `next:` — retired beds stay on disk (runbook GUIDE §On gate closure). From
+  2026-12-08 that `next:` is the closing snapshot, `none — gate closed <date>`
+  (status GUIDE); an older closed bed shows its last live `next:`. Which
+  session is live is runbook law (§What a RUNBOOK is), never a glyph (a
+  closure-receipt proposal was declined law-side, bus POINT 34, 2026-09-10 —
+  reopenable on concrete need). Reach the STATUS and cited closing evidence
+  yourself; the glyph only tells you the file is there to reach.
 
 ## Presence-board client (advisory — informs, never authorizes)
 

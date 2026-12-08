@@ -3,7 +3,7 @@ title: _bus builder — the session's verified multi-seat exchange
 scope: bus
 audience: agent + operator + builder
 machine: both
-verified: 2026-11-19
+verified: 2026-12-08
 ---
 
 # _bus builder — the session's verified multi-seat exchange
@@ -49,8 +49,8 @@ _bus/
     01.oraculum.verdict.md
 ```
 
-There is no inbox, archive, unread marker, cursor, or read-state. Files remain in cycle order
-until the session closes and the folder is pruned. Filename presence does not prove that a
+There is no inbox, archive, unread marker, cursor, or read-state. Files remain in cycle order,
+and stay with the bed, in Git, after the session closes. Filename presence does not prove that a
 claim was read or verified; only the VERDICT closes that edge.
 
 ## File ownership and cycle economy
@@ -195,10 +195,11 @@ remains the only current next action.
 
 ## On session closure
 
-Promote evidence and decisions that outlive the gate, remove the session from the project pulse
-router, and prune the session directory according to the RUNBOOK GUIDE. Do not transplant `_bus/`
-into a permanent mail archive merely because it contains history. Durable facts graduate to
-their own homes; the exchange dies with the gate.
+Promote evidence and decisions that outlive the gate and remove the session from the project pulse
+router, according to the RUNBOOK GUIDE. The bed is not pruned: `_bus/` stays in it, in Git (Majkee
+2026-12-07; all projects, 2026-12-08). Do not transplant `_bus/` into a permanent mail archive
+merely because it contains history. Durable facts graduate to their own homes; the exchange ends
+with the gate, and its files stay as the record of what happened.
 
 ## Style laws
 
@@ -208,7 +209,7 @@ their own homes; the exchange dies with the gate.
 - Exact commands and absolute paths; no assumed shell state.
 - Bare claims are never evidence, including claims made by another agent.
 - `none` is explicit. Silence is incomplete.
-- The bus appears at two seats and disappears with the session.
+- The bus appears at two seats and ends with the session; its files stay in the bed.
 - Preserve artifact case in prose: RUNBOOK, STATUS, PAD, POINT, RETURN, and VERDICT. Preserve
   exact disk case in paths and filename kinds: `RUNBOOK.md`, `STATUS.md`, `pad.*.md`, `_bus/`,
   `*.point.md`, `*.return.md`, and `*.verdict.md`.
