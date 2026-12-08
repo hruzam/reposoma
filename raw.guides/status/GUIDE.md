@@ -117,7 +117,7 @@ last rewrite must say plainly that it is no longer a live position (Majkee 2026-
 the session leaves the `pulse.md` router, the closing head rewrites the whole snapshot once more:
 
 ```yaml
-checkpoint: <the closing evidence — commit or durable pointer>
+checkpoint: concluded — <one sentence> · <pointer to the promoted result — never the closing commit, which comes after>
 in_flight: none
 recovery_probe: <read-only check that the project's pulse.md router no longer names this session; absent = closed as stated, present = closure incomplete>
 holds: none
@@ -127,10 +127,14 @@ expected: none
 
 `updated:`, `writer:`, `host:`, `worktree:` and `gate:` keep their ordinary meaning. `delegated:`
 and `join_when:` are absent: no turn is open at closure. A hold that is still true after the gate
-is not a STATUS line; by the seam test it moves to `flag.md` or the router first. This is the only
-`next:` that is not an action, and nothing is written to STATUS after it. A bed closed before
-2026-12-08 has no closing snapshot: its last `next:` is stale, and the router, not its STATUS,
-says it is closed.
+is not a STATUS line: it becomes a ledger row with a named holder first (runbook GUIDE §On gate
+closure, step 3). This is the only `next:` that is not an action, and nothing is written to STATUS
+after it. The snapshot is step 4 of the last phase; the closing commit (step 6) comes after it, so
+`checkpoint:` never names that commit. The conclusion uses `—`, never `: ` (a colon and a space
+inside a plain YAML value break `yaml.safe_load`); quote the whole value if the sentence needs
+one. A bed closed before 2026-12-08 has no closing snapshot: its
+last `next:` is stale, and the router, not its STATUS, says it is closed. Its own head may write
+one late; the guide does not order it.
 
 ## Replacement law
 

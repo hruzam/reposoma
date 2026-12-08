@@ -231,27 +231,52 @@ POINT, RETURN, VERDICT. Disk case is exact and unchanging — `RUNBOOK.md`, `STA
 
 ## On gate closure
 
-Promote what survives (evidence → the project's evidence home, results → commits or canon),
-then **observations promote before retire** (gaveled majkee 2026-10-07): session-process files in
-the bed — `raw/observations.*` · `*issues*` · `*support*` · `raw/note.*` · the receipt's carriage
-facts — move verbatim to `<project>/.dev/observations/<slug>.<seat>.<date>.md` with an origin
-header (source path · preservation commit · promoter). Retire REFUSES while any such file is
-still in the bed: the head runs the check and a FAIL holds the retire. This completes
-`res/csharp-head-protocol.md` §4 (that manifest classifies by work-value; this names the class it
-lets fall through). Then **retire, and keep the bed** (Majkee 2026-12-07: *"This is stale
-approach, collection of experiences yes"* — nablarva `.dev/session/eSharp/` decisions record §20;
-all projects, his word to the guides seat 2026-12-08): write STATUS's closing snapshot
-(`raw.guides/status/GUIDE.md` §The closing snapshot — `next: none — gate closed <date>`), remove
-the session from `pulse.md`'s router line, and leave `session/<name>/` where it is, in Git. Do not delete it, `git rm --cached` it, or
-add it to the project's `.gitignore`. Private files stay out of Git as before
-([carriers §6](../bus/res/carriers.md)). This supersedes the untrack-and-ignore half of "retire, do
-not delete" (gaveled majkee 2026-11-22); its no-delete half stands. Beds already untracked under
-that rule are not ordered back by this guide; that stays with each owning head.
-When the closure promoted ≥1 observation file, the closing head spawns **@agol once** (bounded:
-read `<project>/.dev/observations/*`, return patterns across sessions + candidate improvements to
-guides / skills / regimes; no verdict shape) → `.dev/observations/harvest.<date>.agol.md`; its
-candidates enter the next RUNBOOK on any line as U-rows (gaveled majkee 2026-10-07, "all three"). PADs survive only when
-they *are* the evidence artifact. A moved PAD leaves a one-line "moved, safe to delete" stub.
+**The last phase — PROVISIONAL** (Majkee 2026-12-08, nablarva `.dev/session/eSharp/` decisions
+record §24: *"drop conclusion, clean ledger close status"*; one-pass fit judged by the eSharp
+manager, VERDICT e40). It starts when the gate is met and verified (a VERDICT, or the operator's
+recorded GO). One pass, in this order. Steps 1–5 wait on no other seat and no provider.
+
+1. **Promote the results.** Evidence → the project's evidence home; results → commits or canon.
+2. **Promote the observations** → `<project>/.dev/observations/<slug>.<seat>.<date>.md`, verbatim,
+   with an origin header. The retire holds while one is still in the bed.
+3. **Clean the ledger.** Tick the session's row in the line ledger. A duty that survives the gate
+   gets its own ledger row with a **named holder** — never a closed STATUS `holds:`.
+4. **Close the STATUS** — its closing snapshot (`raw.guides/status/GUIDE.md` §The closing
+   snapshot): `checkpoint: concluded — <one sentence> · <the pointer from step 1>`, `in_flight:
+   none`, `next: none — gate closed <date>`. The pointer is never the closing commit: that commit
+   does not exist yet.
+5. **Off the router.** Remove the session's own row from `pulse.md`. `pulse.md` is shared: tell the
+   committer it may hold other seats' uncommitted lines, which are not to be staged.
+6. **The closing commit — the one step that leaves the head's hands.** The head hands the named
+   paths and the message to the committer ([carriers §5](../bus/res/carriers.md)); its part ends
+   there. The phase is complete when the committer's receipt names the commit. The bed is
+   committed and stays in Git; private files stay out ([carriers §6](../bus/res/carriers.md)).
+
+**Why, and what changed.**
+
+- **Step 2** (gaveled majkee 2026-10-07): session-process files in the bed — `raw/observations.*` ·
+  `*issues*` · `*support*` · `raw/note.*` · the receipt's carriage facts. The origin header names
+  source path · preservation commit · promoter. The head runs the check; a FAIL holds the retire.
+  The refusal stands although the bed now stays in Git: the next head's reader
+  (`observations_read`) looks only in `.dev/observations/`, so a lesson left in the bed is lost to
+  it. This completes `res/csharp-head-protocol.md` §4 (that manifest classifies by work-value;
+  this names the class it lets fall through).
+- **Step 3:** a project without a line ledger records the surviving duty in `flag.md`, by the seam
+  test — a proposal; Majkee's to decide.
+- **The bed stays** (Majkee 2026-12-07: *"This is stale approach, collection of experiences yes"* —
+  decisions record §20; all projects, his word to the guides seat 2026-12-08). Do not delete it,
+  `git rm --cached` it, or add it to the project's `.gitignore`. This supersedes the
+  untrack-and-ignore half of "retire, do not delete" (gaveled majkee 2026-11-22); its no-delete
+  half stands. Beds already untracked under that rule are not ordered back; that stays with each
+  owning head. A bed closed before 2026-12-08 **may** get a late closing snapshot (step 4 only)
+  from its own head, so that it stops reading as live; the guide does not order it.
+- **Retired: the closing @agol harvest** (Majkee 2026-12-08: *"retire this agol turn"*; of the
+  call, 2026-12-07: *"agol has some issue, every time"* — decisions record §21, §24; witnessed
+  case: `.dev/observations/team-x2-agol-failure.hemisphere.2026-12-07.md`). It was gaveled
+  2026-10-07 with its U-row intake; both go. A harvest in another shape (an auditor's) may come
+  back by Majkee's word; none is ordered. **Retired: the prune** (§20).
+- PADs survive only when they *are* the evidence artifact. A moved PAD leaves a one-line "moved,
+  safe to delete" stub.
 
 ## Style laws
 

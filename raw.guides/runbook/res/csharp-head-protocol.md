@@ -24,7 +24,8 @@ chapter-of: runbook
 ## What distinguishes it
 
 - **First in, last out.** Opens the table before any architect sits; remains after the gavel for
-  the closing sweep — receipts committed before retire, owed edits tracked until landed.
+  the closing sweep — the last phase (GUIDE §On gate closure): receipts committed before retire,
+  owed edits tracked until landed.
 - **Not the `/octopus` skill's exit.** The skill plans-and-parks; the cSharp authors and STAYS —
   same producer shape, different exit.
 - **Navigator, never the instrument's author.** Bodies of work are delegated whole; the head

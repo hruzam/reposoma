@@ -48,6 +48,10 @@ status_owner: <one declared participant>
 
 - <Adjacent work excluded from this gate.>
 
+## At closure
+
+- The last phase: `/home/hruzam/reposoma/raw.guides/runbook/GUIDE.md`, §On gate closure — six steps, in order.
+
 ## Provisional coordination carry-forward
 
 <!-- Include for authorized multi-seat work using file-poke; omit when not applicable. -->
