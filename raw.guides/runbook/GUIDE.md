@@ -239,8 +239,9 @@ recorded GO). One pass, in this order. Steps 1–5 wait on no other seat and no 
 1. **Promote the results.** Evidence → the project's evidence home; results → commits or canon.
 2. **Promote the observations** → `<project>/.dev/observations/<slug>.<seat>.<date>.md`, verbatim,
    with an origin header. The retire holds while one is still in the bed.
-3. **Clean the ledger.** Tick the session's row in the line ledger. A duty that survives the gate
-   gets its own ledger row with a **named holder** — never a closed STATUS `holds:`.
+3. **Clean the ledger.** Tick the session's row in the line ledger (no line ledger: `flag.md`). A
+   duty that survives the gate gets its own row with a **named holder** — never a closed STATUS
+   `holds:`.
 4. **Close the STATUS** — its closing snapshot (`raw.guides/status/GUIDE.md` §The closing
    snapshot): `checkpoint: concluded — <one sentence> · <the pointer from step 1>`, `in_flight:
    none`, `next: none — gate closed <date>`. The pointer is never the closing commit: that commit
@@ -261,8 +262,8 @@ recorded GO). One pass, in this order. Steps 1–5 wait on no other seat and no 
   (`observations_read`) looks only in `.dev/observations/`, so a lesson left in the bed is lost to
   it. This completes `res/csharp-head-protocol.md` §4 (that manifest classifies by work-value;
   this names the class it lets fall through).
-- **Step 3:** a project without a line ledger records the surviving duty in `flag.md`, by the seam
-  test — a proposal; Majkee's to decide.
+- **Step 3:** a project without a line ledger records the surviving duty in `flag.md`, with its
+  named holder (the seam test; Majkee 2026-12-08: *"flag.md as fallback yes"*).
 - **The bed stays** (Majkee 2026-12-07: *"This is stale approach, collection of experiences yes"* —
   decisions record §20; all projects, his word to the guides seat 2026-12-08). Do not delete it,
   `git rm --cached` it, or add it to the project's `.gitignore`. This supersedes the
