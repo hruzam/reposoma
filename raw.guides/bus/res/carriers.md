@@ -130,7 +130,10 @@ with `yaml.safe_load`. Inside single quotes, double each apostrophe (`'Majkee''s
 **The committer's checklist.** One command at a time. Go on only when its gate holds; any other result: stop and
 report. From step 2 until the push is checked, no seat edits the named paths and no seat stages in this tree.
 
-1. `git pull --ff-only`. Gate: it succeeds.
+1. `git fetch origin <branch>`, then `git merge --ff-only origin/<branch>`. Gate: both succeed. Not `git pull`:
+   where `pull.rebase=true` (ia-sync's own config) a pull rebases, and a rebase refuses any dirty tree. A
+   fast-forward merge goes through a dirty tree unless it would touch a dirty path; then stop and report (Majkee,
+   2026-12-08).
 2. `git diff --cached --quiet`. Gate: exit 0, nothing staged yet. Someone else's staged work: stop, and leave it.
 3. `git add -- <paths>`, then `git diff --cached --name-only`. Gate: exactly the named files.
 4. `TREE=$(git write-tree)`: the index the scan reads.

@@ -241,7 +241,8 @@ recorded GO). One pass, in this order. Steps 1–5 wait on no other seat and no 
    with an origin header. The retire holds while one is still in the bed.
 3. **Clean the ledger.** Tick the session's row in the line ledger (no line ledger: `flag.md`). A
    duty that survives the gate gets its own row with a **named holder** — never a closed STATUS
-   `holds:`.
+   `holds:`. Add **one line** to the ledger's `## Carry` section — the light harvest:
+   `- <date> · <session> · <what the next head or a guide should take, one line> → <pointer>`.
 4. **Close the STATUS** — its closing snapshot (`raw.guides/status/GUIDE.md` §The closing
    snapshot): `checkpoint: concluded — <one sentence> · <the pointer from step 1>`, `in_flight:
    none`, `next: none — gate closed <date>`. The pointer is never the closing commit: that commit
@@ -264,6 +265,14 @@ recorded GO). One pass, in this order. Steps 1–5 wait on no other seat and no 
   this names the class it lets fall through).
 - **Step 3:** a project without a line ledger records the surviving duty in `flag.md`, with its
   named holder (the seam test; Majkee 2026-12-08: *"flag.md as fallback yes"*).
+- **The light harvest** (Majkee 2026-12-08: *"harvest yes … can be oneliner in separate sector in
+  ledger"*) replaces the agol harvest. The closing head knows best what was special; it writes one
+  line, with a pointer, and nothing is called. `## Carry` sits beside the ledger's other sections
+  (`flag.md` keeps its own when it is the ledger); create it on first use, append only, one line per
+  closed session. Readers, none obliged: the next head on the line (at authoring, beside
+  `observations_read`) · the guides seat, for guide-shaped lines (candidates; Majkee gavels) · a
+  coordinating seat, for patterns across sessions. A reader reads that section only, never the
+  whole ledger.
 - **The bed stays** (Majkee 2026-12-07: *"This is stale approach, collection of experiences yes"* —
   decisions record §20; all projects, his word to the guides seat 2026-12-08). Do not delete it,
   `git rm --cached` it, or add it to the project's `.gitignore`. This supersedes the
@@ -274,8 +283,8 @@ recorded GO). One pass, in this order. Steps 1–5 wait on no other seat and no 
 - **Retired: the closing @agol harvest** (Majkee 2026-12-08: *"retire this agol turn"*; of the
   call, 2026-12-07: *"agol has some issue, every time"* — decisions record §21, §24; witnessed
   case: `.dev/observations/team-x2-agol-failure.hemisphere.2026-12-07.md`). It was gaveled
-  2026-10-07 with its U-row intake; both go. A harvest in another shape (an auditor's) may come
-  back by Majkee's word; none is ordered. **Retired: the prune** (§20).
+  2026-10-07 with its U-row intake; both go — the light harvest (step 3) takes its place.
+  **Retired: the prune** (§20).
 - PADs survive only when they *are* the evidence artifact. A moved PAD leaves a one-line "moved,
   safe to delete" stub.
 
