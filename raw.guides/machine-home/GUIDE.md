@@ -37,6 +37,18 @@ chapters: "services.md (service ops) · resource-control.md (memory-pressure def
 
 ---
 
+## This host's journal
+
+History of work on this host lives in the shared journal, one H2 per session, newest first:
+`~/ia-sync/journal.host-cleanup.md` · every `## HOME — <date> · …` H2. Read only this host's
+entries (the newest comes first; stop when you have enough):
+
+```sh
+awk '/^## /{p=/^## HOME/} p' ~/ia-sync/journal.host-cleanup.md | head -60
+```
+
+One entry can be cited exactly: `~/ia-sync/journal.host-cleanup.md · ## <its full H2>`.
+
 ## 🖥️ Hardware Specifications
 
 ### CPU & Memory

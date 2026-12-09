@@ -3,7 +3,7 @@ title: Monitor host — bootstrap, inventory and remote access readiness
 scope: machine-monitor
 audience: operator + agent
 machine: monitor
-verified: 2026-11-12
+verified: 2026-12-09
 half_life_days: 30
 recheck:
   - https://tailscale.com/docs/install/linux
@@ -25,8 +25,20 @@ zsh -ic 'print -r -- $MACHINE_NAME' # monitor after shell bootstrap
 cat ~/ia-sync/machines.json
 ```
 
-Read `~/ia-sync/AGENTS.md` and the newest `journal.host-cleanup.md` entry before
-maintenance. Source and deploy discipline: `~/ia-sync/SYNC_DISCIPLINE.md`.
+Read `~/ia-sync/AGENTS.md` and this host's newest journal entry (`## This host's journal`, below)
+before maintenance. Source and deploy discipline: `~/ia-sync/SYNC_DISCIPLINE.md`.
+
+## This host's journal
+
+History of work on this host lives in the shared journal, one H2 per session, newest first:
+`~/ia-sync/journal.host-cleanup.md` · every `## MONITOR — <date> · …` H2. Read only this host's
+entries (the newest comes first; stop when you have enough):
+
+```sh
+awk '/^## /{p=/^## MONITOR/} p' ~/ia-sync/journal.host-cleanup.md | head -60
+```
+
+One entry can be cited exactly: `~/ia-sync/journal.host-cleanup.md · ## <its full H2>`.
 
 ## Current role and boundaries
 
@@ -41,21 +53,21 @@ PHP, database, web server or Docker stack was started for this integration.
 
 ## Verified local inventory
 
-Observed 2026-11-12 unless identified as operator intent:
+Observed 2026-11-12; rechecked 2026-12-09 (all rows; changed rows say so) unless identified as operator intent:
 
 | Item | Observation |
 |---|---|
 | OS | Manjaro Linux, x86_64; kernel 6.18.55-1-MANJARO |
 | CPU | Intel Core i3-5005U, 2 cores / 4 threads |
 | RAM | MemTotal 12,151,568 KiB, approximately 11.6 GiB |
-| Storage | sda 223.6 GiB; sda1 EFI; sda2 Btrfs root/home; about 209 GiB available at inventory |
+| Storage | sda 223.6 GiB; sda1 EFI; sda2 Btrfs root/home; about 205 GiB available (2026-12-09) |
 | Swap | None observed; memory-pressure protection remains to be assessed |
-| Present | OpenSSH client, Git, rsync, zsh, Python 3, curl, tmux |
+| Present | OpenSSH client, Git, rsync, zsh, Python 3, curl, tmux; since 2026-12-09 also gh 2.104 (logged in as hruzam, git protocol ssh), Claude Code, Codex CLI, Sublime Text 4 (Package Control, MarkdownPreview, sublime-keymap 1.5, editor-pin 1.3) |
 | Missing from command lookup | zellij, PHP, Composer, Docker, Node.js, npm |
 | Access tools | Tailscale 1.102.5 and jq 1.8.2 installed by operator; tailscaled running, enrolled |
 | SSH identity | Local ed25519 keypair exists; private material stays local |
 | Git access | Authenticated pulls verified for ia-sync/main and reposoma/core after public-key registration and selecting the existing unlocked local SSH agent. |
-| Git author configuration | Configured locally in ia-sync and reposoma using the public address explicitly supplied by majkee on 2026-11-12; email accounts were not accessed. |
+| Git author configuration | Global `~/.gitconfig`, the same identity on all three hosts (normalized 2026-12-09 on Majkee's word); no per-repo overrides. |
 | Initial shell | Manjaro defaults; empty ~/.config/zsh; no MACHINE_NAME |
 
 RAM and missing PHP resemble home. They are **not identity evidence for home**.
