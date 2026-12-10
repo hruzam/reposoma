@@ -6,7 +6,7 @@ seat: eSharp manager — the orchestrator across working groups (agent trajector
 project: nablarva
 projects: [nablarva, ia-sync, reposoma]
 root: ~/unikuklatrix/nablarva
-commit: ace346e (core) — home equals origin at 04:25 UTC; the manager's own last commit is 7c7904b, and one more batch is with supervisor-nabl (POINT e81)
+commit: e185d57 (core) — home equals origin at 04:27 UTC; one more batch is with supervisor-nabl (POINT e83)
 task: Orchestrate across the working groups — keep one page of last state per group, carry what crosses lines, release the shared auditor one team at a time; never do a group's work
 resume: tmux session helloWorld, window eSharp, pane %77 — in that pane /clear (or a fresh `claude --agent trajectory`), then paste prompt-0. The old session is d94ea5ee-8f05-49fd-bdd7-69ad160fdb11.
 model: fable
@@ -93,13 +93,17 @@ alone, say so in the observations file; if not, say what was missing.
    its builder must know (the queue file has them).
 2. **Row 1 of that queue** — the `pane-look` connection diagnostic: the owner said "take" on 2026-12-08; **not merged,
    not deployed** at card time (checked). It is the owner's step; do not chase it, do report it.
-3. **The audit queue is free.** Expected: the Sublime surface's feasibility packet
+3. **One audit is running: row 4 of the queue — the `push-gate` candidate**, asked by the germline owner, released
+   2026-12-10 04:26 UTC (`eSharp/_bus/82.manager.point.md`). The auditor answers the owner at
+   `eSharp/_bus/in.germline.2.auditor.return.md` and sends one word into pane `%77`. **Release nothing else until it
+   has returned**; then mark the row in the cache. Expected after it: the Sublime surface's feasibility packet
    (`sublime-ide-X0-terminal-surface`, head Cartan; it reports to you once per major phase).
 4. **Not told yet — the light harvest** (one line in a closing head's ledger `## Carry` section; guides, reposoma
    `0a8f513`): Cartan for the Sublime surface, at its next report. The window line was told (e73).
-5. **Uncommitted in `eSharp/` at 04:25 UTC:** only what POINT e81 names for `supervisor-nabl` (this page's renewal, the
-   board, one file of the guides seat) — check its RETURN `eSharp/_bus/81.supervisor-nabl.return.md` first. 
-   `raw/request.cartan-sublime.2026-12-08.md` is Cartan's, modified, for Cartan's own route — leave it.
+5. **Uncommitted in `eSharp/` at 04:28 UTC:** only what POINT e83 names for `supervisor-nabl` — check its RETURN
+   `eSharp/_bus/83.supervisor-nabl.return.md` first. Other seats keep dropping `in.<seat>.<n>.*` files into this bus;
+   commit them with your batches. `raw/request.cartan-sublime.2026-12-08.md` is Cartan's, modified, for Cartan's own
+   route — leave it.
 6. **The guides seat** (pane `%148`) stood at 9% context on 2026-12-09 and at 71% on 2026-12-10. Its entry card
    `eSharp/CACHE.guides.pointer.md` lives in your folder by your yes; it is ignored by Git (`CACHE.*.md`) — it is not a
    stray. Your own `CACHE.team.pointer.md` is tracked.
@@ -116,7 +120,7 @@ Read live tmux first; these are as of 2026-12-10 03:00 UTC. All in tmux session 
 |---|---|---|
 | **supervisor-nabl** (Codex) | `%59` · thread `01a253d3-efad-7421-a43f-6edbd37a9c7b` | Commits and pushes in nablarva on a POINT. Writes its RETURN first and stages it, so a push leaves nothing behind. **Stops correctly** when the index is not empty or foreign paths appear — a stop is information, not a failure. Answers within one to three minutes. Every POINT of mine says "same task as e33". |
 | **supervisor-sync** (Codex) | `%60` · thread `01a253e0-a2db-77c0-a615-c9332c0eff38` | The same service for `~/ia-sync`. Never used by the manager. The guides seat and the germline owner send it POINTs through *my* bus (`in.guides.N.*`, `in.germline.N.*`); I only commit those files. |
-| **auditor** (Claude, Fable) | `%66` · session `2baf92b8…` | The shared global auditor. Parks between audits and waits for my POINT. Thorough: it reproduces findings itself and uses `assay` / `trajectory` children. Its timestamps run a few minutes ahead of the clock, and its pointer line reaches me after its file. Three audits done (queue rows 1–3). |
+| **auditor** (Claude, Fable) | `%66` · session `2baf92b8…` | The shared global auditor. Parks between audits and waits for my POINT. Thorough: it reproduces findings itself and uses `assay` / `trajectory` children. Its timestamps run a few minutes ahead of the clock, and its pointer line reaches me after its file. Three audits done (queue rows 1–3); the fourth is running at card time. |
 | **window helper pair** — tmux session `seswin` | lead `%80` (Claude, session `e15e9ec3…`) · audit `%81` (Codex, thread `01a2555f-ab9b-7b13-8bde-a29ecaabbd2a`, "developer-auditor") | Fresh minds since 2026-12-08. **The lead watches files**: it starts on my RETURN before I press Enter — for it, write the file and send no line. It puts its gate to Majkee as a **choice dialog in its own pane**; never type there then. It stages its own paths, but only into an index it has just seen empty. No session is open on the line now. |
 | **guides** (Claude, atlas build) | `%148` · session `1c6ccbcc…` | The guide master, keeper of `~/reposoma/raw.guides/`. 9% context on 2026-12-09, 71% on 2026-12-10. Careful and exact; issues VERDICTs on my RETURNs and catches my overstatements. Has no bed: writes into my bus as `in.guides.N.*`; its journal is `~/ia-sync/_staging/dev-journal.guides.md`; commits in reposoma through its own `delta`. |
 | **germline engineer** (Codex, Cartan) | `%114` · thread `01a25465-a59c-7b82-b0cb-c1c7545ec675` · works in `~/ia-sync` | Owner of `~/ia-sync/germline/` (source, stamp, commit, deploy). Replies fully and fast. Also uses my bus as a file home. |
