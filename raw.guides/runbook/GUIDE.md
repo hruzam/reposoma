@@ -180,10 +180,13 @@ measured size is a **check, not a cage**: nablarva's wake test (2026-12) measure
 reading, a local example to measure against, never a rule.
 
 **No card, read the cache** *(majkee 2026-12-09)*. A seat that arrives without a cold-start card reads the bed's
-`CACHE.team.md`, then asks its head. It does not rebuild the session from the bus. **Buffer → release.** When a partner
-holds knowledge or a plan the pen needs, it writes two files, `raw/TEACH.<seat>.md` and `raw/BUFFER.<seat>.md`. The pen
-merges them into the plan and records `_bus/00.<pen>.release.md`. `release` is the start signal under the standing
-blessing; a file's arrival is only a signal to read. Worked example: nablarva `.dev/session/team-X4-geo-docs/`.
+`CACHE.team.md` if one exists, then asks its head. A cache is optional orientation (often git-ignored); with none, the seat
+asks its head and reads RUNBOOK and STATUS, which keeps sole doing-state (L9′). It does not rebuild the session from the bus.
+**Buffer → release.** When a partner holds knowledge or a plan the pen needs, it writes two files,
+`raw/TEACH.<seat>.md` and `raw/BUFFER.<seat>.md`. The pen merges them into the plan and starts the work with an ordinary
+POINT to the partner (bus GUIDE disk contract) whose scope says `release`. A release starts already-authorized work
+under the standing blessing; it never enlarges a grant. A file's arrival is only a signal to read. Worked example:
+nablarva `.dev/session/team-X4-geo-docs/` (its `_bus/00.*.release.md` predates this POINT form).
 
 Every prompt is copy-pasteable: **absolute paths, no assumed working directory.** When two
 seats run from different roots this is not optional — a relative path silently resolves against
