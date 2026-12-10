@@ -3,7 +3,7 @@ title: Project topology — the two repo shapes (flat default · sync/deploy twi
 scope: project-topology
 audience: operator + agent + builder
 machine: both
-verified: 2026-12-05
+verified: 2026-12-09
 ---
 
 # Project topology — which shape a project takes, and why
@@ -67,6 +67,15 @@ git already solves machines.
 - **Branch `core`.** Flat projects may commit direct to `core`; parallel work =
   `git worktree`, not a second clone.
 - **PROJECT.yaml declares the shape:** `harness.shape: flat | sync-deploy`.
+- **One instruction source per scope:** a repo root, or a scoped folder with its own rules (e.g. ia-sync's `zsh/`,
+  `codex/`), keeps them in `AGENTS.md`; a `CLAUDE.md` beside it holds only the line `@AGENTS.md`, never a second copy
+  (Majkee 2026-12-08, team-X4: *"CLAUDE yes but same form `->@AGENTS.md`"*; per scope, not per repo, after a Houston
+  consult 2026-12-10 — scoped `AGENTS.md` files stay). Where the root pair sits follows the shape (tracked at the root
+  in flat; the twin's `claude/` in sync-deploy). A deployed global `CLAUDE.md` with no `AGENTS.md` beside it is outside
+  this rule. Codex reads `AGENTS.md`. Claude Code read it
+  natively in a 2026-12-09 test (2.1.340), and the import added no second copy (Δ 67 cache-create tokens, 400-line
+  canary); the import covers versions or settings without that discovery. Evidence: nablarva
+  `.dev/session/team-X4-geo-docs/raw/P1.claude.receipt.md`.
 
 ## Manifest
 

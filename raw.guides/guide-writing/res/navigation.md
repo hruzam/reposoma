@@ -3,7 +3,7 @@ title: Navigation — a frontmatter map for documents not read whole
 chapter-of: guide-writing
 audience: agent + operator + builder
 machine: both
-verified: 2026-12-05
+verified: 2026-12-09
 status: DRAFT — Majkee 2026-12-05 (relay-X3-tests block 75; his word in wake-X0-saddle questions §2)
 ---
 
@@ -52,6 +52,26 @@ nav_read() {  # args: file, the exact at: line (an H1 or H2 heading)
 ```
 
 The section ends at the next H1 or H2. A missing or ambiguous anchor prints nothing but the STOP.
+
+## Pointing into a section from outside
+
+A brief, ledger or kit row that sends a reader to one passage names it in this form, where the reader sees it before
+opening the file:
+
+`<path> · ## <exact H2> · row "<bold row label>"`
+
+The section part is any valid `at:` line: an exact H2, or the H1 for the introduction. The row part comes only where
+the target is a list item; without it the reader reads the section with `nav_read`.
+
+- **Reader:** `grep -n -F '<row label>' <path>`, then one bounded read from that line to the row's end (the next
+  `- **` item, or the next H1 or H2). Reading wider after the match gives back what the locator saved.
+- **Writer:** the label is a list item's bold lead (`- **label** — …`), unique within its H2. A line range may follow
+  as a hint (`:69-70`), never instead of the label: lines move on the next edit. Pin a commit only for a durable
+  citation.
+- **Evidence** (team-X4 P1, 2026-12-08, n=1 per cell): both runtimes reached the right row in both conditions.
+  Claude's tool output fell from 3,162 to 799 bytes. Codex found the row one call earlier, then read wider: 36,064
+  bytes against 28,202. Receipts: nablarva `.dev/session/team-X4-geo-docs/raw/P1.claude.receipt.md`,
+  `P1.codex.receipt.md`, `P1.cartan.check.md`.
 
 ## Rules
 
