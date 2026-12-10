@@ -6,7 +6,7 @@ seat: eSharp manager — the orchestrator across working groups (agent trajector
 project: nablarva
 projects: [nablarva, ia-sync, reposoma]
 root: ~/unikuklatrix/nablarva
-commit: 1736683 (core) — home equals origin at card time; the manager's own last commit is 368301d
+commit: ace346e (core) — home equals origin at 04:25 UTC; the manager's own last commit is 7c7904b, and one more batch is with supervisor-nabl (POINT e81)
 task: Orchestrate across the working groups — keep one page of last state per group, carry what crosses lines, release the shared auditor one team at a time; never do a group's work
 resume: tmux session helloWorld, window eSharp, pane %77 — in that pane /clear (or a fresh `claude --agent trajectory`), then paste prompt-0. The old session is d94ea5ee-8f05-49fd-bdd7-69ad160fdb11.
 model: fable
@@ -97,11 +97,10 @@ alone, say so in the observations file; if not, say what was missing.
    (`sublime-ide-X0-terminal-surface`, head Cartan; it reports to you once per major phase).
 4. **Not told yet — the light harvest** (one line in a closing head's ledger `## Carry` section; guides, reposoma
    `0a8f513`): Cartan for the Sublime surface, at its next report. The window line was told (e73).
-5. **Uncommitted in `eSharp/_bus/` at card time:** `in.guides.8.return.md`, `in.guides.9.point.md`,
-   `in.germline.1.point.md`, `in.germline.1.supervisor-sync.return.md` — other seats' files that use this bus as their
-   home; and `last-state.md`. One POINT to `supervisor-nabl` commits them. `raw/request.cartan-sublime.2026-12-08.md`
-   is Cartan's, modified, for Cartan's own route — leave it.
-6. **The guides seat** (pane `%148`) had 9% context left on 2026-12-09. Its entry card
+5. **Uncommitted in `eSharp/` at 04:25 UTC:** only what POINT e81 names for `supervisor-nabl` (this page's renewal, the
+   board, one file of the guides seat) — check its RETURN `eSharp/_bus/81.supervisor-nabl.return.md` first. 
+   `raw/request.cartan-sublime.2026-12-08.md` is Cartan's, modified, for Cartan's own route — leave it.
+6. **The guides seat** (pane `%148`) stood at 9% context on 2026-12-09 and at 71% on 2026-12-10. Its entry card
    `eSharp/CACHE.guides.pointer.md` lives in your folder by your yes; it is ignored by Git (`CACHE.*.md`) — it is not a
    stray. Your own `CACHE.team.pointer.md` is tracked.
 7. **Group 2, the shared terminal:** parked on Majkee's word (§22). Do not frame it.
@@ -119,7 +118,7 @@ Read live tmux first; these are as of 2026-12-10 03:00 UTC. All in tmux session 
 | **supervisor-sync** (Codex) | `%60` · thread `01a253e0-a2db-77c0-a615-c9332c0eff38` | The same service for `~/ia-sync`. Never used by the manager. The guides seat and the germline owner send it POINTs through *my* bus (`in.guides.N.*`, `in.germline.N.*`); I only commit those files. |
 | **auditor** (Claude, Fable) | `%66` · session `2baf92b8…` | The shared global auditor. Parks between audits and waits for my POINT. Thorough: it reproduces findings itself and uses `assay` / `trajectory` children. Its timestamps run a few minutes ahead of the clock, and its pointer line reaches me after its file. Three audits done (queue rows 1–3). |
 | **window helper pair** — tmux session `seswin` | lead `%80` (Claude, session `e15e9ec3…`) · audit `%81` (Codex, thread `01a2555f-ab9b-7b13-8bde-a29ecaabbd2a`, "developer-auditor") | Fresh minds since 2026-12-08. **The lead watches files**: it starts on my RETURN before I press Enter — for it, write the file and send no line. It puts its gate to Majkee as a **choice dialog in its own pane**; never type there then. It stages its own paths, but only into an index it has just seen empty. No session is open on the line now. |
-| **guides** (Claude, atlas build) | `%148` · session `1c6ccbcc…` | The guide master, keeper of `~/reposoma/raw.guides/`. **9% context left on 2026-12-09.** Careful and exact; issues VERDICTs on my RETURNs and catches my overstatements. Has no bed: writes into my bus as `in.guides.N.*`; its journal is `~/ia-sync/_staging/dev-journal.guides.md`; commits in reposoma through its own `delta`. |
+| **guides** (Claude, atlas build) | `%148` · session `1c6ccbcc…` | The guide master, keeper of `~/reposoma/raw.guides/`. 9% context on 2026-12-09, 71% on 2026-12-10. Careful and exact; issues VERDICTs on my RETURNs and catches my overstatements. Has no bed: writes into my bus as `in.guides.N.*`; its journal is `~/ia-sync/_staging/dev-journal.guides.md`; commits in reposoma through its own `delta`. |
 | **germline engineer** (Codex, Cartan) | `%114` · thread `01a25465-a59c-7b82-b0cb-c1c7545ec675` · works in `~/ia-sync` | Owner of `~/ia-sync/germline/` (source, stamp, commit, deploy). Replies fully and fast. Also uses my bus as a file home. |
 | **Cartan as line head** (Codex) | `%118` · thread `01a248c9-05a0-7173-9b13-a2aa9b7a6821` | Head of Team-X and of the Sublime surface; partner on the documentation line. Sets short deadlines (10–30 minutes) and checks the exact RETURN path. Was at 25% context on 2026-12-08. |
 | **roster pair** | hemisphere `%126` (Codex, thread `01a24e6d-421b-7b53-8a5d-401a3c64283a`, "heml") · hemisphere-c `%128` (Claude, session `81154b1f…`, "hemr") | Gate complete, bed kept. hemisphere-c's one duty to me — the roster read of the seat-record contract — is **done** (`eSharp/_bus/50.hemisphere-c.return.md`). Majkee sometimes answers my questions in hemisphere-c's pane; it relays them by file. |
@@ -140,7 +139,6 @@ Checked at card time where it says "checked"; everything else is as last heard.
 - The deploy of the seat-status glue (ia-sync `d9fb725` + `4ef69cd`), with his `autoMode` block saved first.
 - Retirement of the old reposoma history's custody (the G1 proof passed its audit; a recommendation only).
 - His gavel on the provisional last phase of a session.
-- A fresh mind or a hand-over for the guides seat (9%); the guides' uncommitted adoption of team-X4's draft "on his go".
 - Whether a roster listing is wanted at all (asked 2026-12-07; never answered).
 - Whether the shared auditor may take work that is not a build (I released the G1 proof audit and asked).
 - nablarva `AGENTS.md` still says session dirs "die with the task" and "before prune" — his file (it is modified and
@@ -165,7 +163,8 @@ Checked at card time where it says "checked"; everything else is as last heard.
 
 **Other owners' — the manager only watches**
 - **germline owner:** the `pane-look` diagnostic — taken on 2026-12-08, **not merged, not deployed** (checked: no commit
-  on the program since 2026-12-05; the deployed controller has no exit 5).
+  on the program since 2026-12-05; the deployed controller has no exit 5). Also its to land: `doc-locate` as
+  `~/.germline/programs/doc-locate/` (a candidate in team-X4's bed today).
 - **window line (no head now):** the ledger's "Open" rows — the deploy's first live look; the Codex side (Majkee: "do
   not forget on codex side"); one live run on the final revision; the interrupt and crash rows; the cost of `/clear`;
   the §5 word; removal of the worktrees `nablarva.wt/seatrec` and `seatrec-run` (checked: both still exist) and of the
@@ -173,7 +172,8 @@ Checked at card time where it says "checked"; everything else is as last heard.
   cold-start card is committed).
 - **Sublime surface (Cartan):** STATUS of 2026-12-08; next is an isolated editor profile and one hosting probe; then
   its packet comes to the audit queue.
-- **documentation line:** `documentation-X2-normalisation` in preparation; no STATUS, not on the router.
+- **documentation line:** `documentation-X2-normalisation` — released by Majkee 2026-12-10 03:33 UTC; a RUNBOOK draft, no
+  STATUS yet, not on the router (checked 04:25 UTC). Head: a Claude Flight on Fable; a Codex Flight second.
 - **team kit's custodian:** `docs/team-kit.md` still names "harness-claude" as guides keeper (checked: five lines).
 - **two beds on nobody's line that I coordinate** still order an agol pass at closure: nablarva
   `termpanum-X1-source-qualification` (RUNBOOK line 260), ia-sync `incarnations-00-mechanism` (line 128).
@@ -207,6 +207,12 @@ Checked at card time where it says "checked"; everything else is as last heard.
 
 ## Finding a passage without reading a file — the tools
 
+- **`doc-locate` — the tool made for this** (team-X4, 2026-12-09; a candidate, not yet in `~/.germline/programs/`):
+  `bash ~/unikuklatrix/nablarva/.dev/session/team-X4-geo-docs/raw/doc-locate/scripts/locate.sh '<path> · ## <exact H2> · row "<label>"'`
+  prints exactly that section or that one row. `--check <file>` lints a document's anchors (duplicate H2s or row
+  labels); `--pointers <file>` checks that every locator written in it resolves. Read its `controller.md` beside the
+  script. `eSharp/last-state.md` and this card pass `--check`; write pointers in its form so that a reader can enter by
+  passage.
 - **A cache or any long file with H2 sections:** `grep -n '^## ' FILE`, then read one section by its line numbers.
 - **A guide's map only:** `awk 'NR==1 && /^---$/ {f=1; next} f && /^---$/ {exit} f' FILE` — the frontmatter's
   `{at:, read:}` entries say which section to open at wake or before which operation.
