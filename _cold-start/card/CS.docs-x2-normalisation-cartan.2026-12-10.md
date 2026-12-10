@@ -12,6 +12,7 @@ model: sol
 dedicated: Cartan, working with claude-seniorDev
 recommend: Take the shared first read once, then run short cycles against a recorded checkout.
 pointers:
+  - /home/hruzam/unikuklatrix/nablarva/.dev/session/documentation-X2-normalisation/raw/WORKFLOW.md   # read first: flow + bus tools
   - ~/unikuklatrix/nablarva/.dev/session/documentation-X2-normalisation/raw/SUBSTRATE.normalisation.md
   - ~/unikuklatrix/nablarva/.dev/session/documentation-X2-normalisation/raw/CONSIDER.cartan.md
   - ~/reposoma/_cold-start/card/CS.docs-x2-normalisation-seniordev.2026-12-10.md

@@ -13,6 +13,7 @@ model: opus
 dedicated: claude-seniorDev (trajectory) with Cartan (cartan-head) as epistemic partner
 recommend: Read the first-read set once, fully; then work in small locator-scoped cycles. Ask yourself before asking the head.
 pointers:
+  - /home/hruzam/unikuklatrix/nablarva/.dev/session/documentation-X2-normalisation/raw/WORKFLOW.md   # read first: flow + bus tools
   - /home/hruzam/unikuklatrix/nablarva/.dev/session/documentation-X2-normalisation/raw/SUBSTRATE.normalisation.md
   - /home/hruzam/unikuklatrix/nablarva/.dev/session/documentation-X2-normalisation/raw/BUFFER.majkee.2026-12-10.md
   - /home/hruzam/unikuklatrix/nablarva/.dev/session/documentation-X2-normalisation/raw/CONSIDER.cartan.md
