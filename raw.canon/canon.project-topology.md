@@ -47,6 +47,9 @@ applications-in-common relocation — retrofitting cost a full executor run and
 - **Branch:** devenv follows the project's branch convention (`core`).
 - **Deploy caution:** `deploy.sh` overwrites app-side harness with the repo snapshot —
   never run it when the app-side is ahead of the last sync. Sync first.
+- **One instruction source per scope** (`AGENTS.md` holds the rules; `CLAUDE.md` beside it is only `@AGENTS.md`):
+  `raw.guides/project-topology/GUIDE.md` · `## Invariants — hold in BOTH shapes` · row "One instruction source per
+  scope" (majkee 2026-12-10: the guide holds it, canon points).
 
 ## Recorded shapes
 
