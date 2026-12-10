@@ -179,6 +179,12 @@ a wake as one line pointing to indexed navigation (e.g. a project's `docs/<slug>
 measured size is a **check, not a cage**: nablarva's wake test (2026-12) measures against about 5,000 tokens of project
 reading, a local example to measure against, never a rule.
 
+**No card, read the cache** *(majkee 2026-12-09)*. A seat that arrives without a cold-start card reads the bed's
+`CACHE.team.md`, then asks its head. It does not rebuild the session from the bus. **Buffer → release.** When a partner
+holds knowledge or a plan the pen needs, it writes two files, `raw/TEACH.<seat>.md` and `raw/BUFFER.<seat>.md`. The pen
+merges them into the plan and records `_bus/00.<pen>.release.md`. `release` is the start signal under the standing
+blessing; a file's arrival is only a signal to read. Worked example: nablarva `.dev/session/team-X4-geo-docs/`.
+
 Every prompt is copy-pasteable: **absolute paths, no assumed working directory.** When two
 seats run from different roots this is not optional — a relative path silently resolves against
 the wrong tree.
