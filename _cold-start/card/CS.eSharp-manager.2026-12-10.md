@@ -10,7 +10,7 @@ commit: e185d57 (core) — home equals origin at 04:27 UTC; one more batch is wi
 task: Orchestrate across the working groups — keep one page of last state per group, carry what crosses lines, release the shared auditor one team at a time; never do a group's work
 resume: tmux session helloWorld, window eSharp, pane %77 — in that pane /clear (or a fresh `claude --agent trajectory`), then paste prompt-0. The old session is d94ea5ee-8f05-49fd-bdd7-69ad160fdb11.
 model: fable
-dedicated: trajectory (Claude) as the manager until an orchestrator definition exists; supervisor-nabl (Codex) for every commit and push in nablarva; the shared auditor only by the manager's release
+dedicated: trajectory (Claude) so far; Majkee, 2026-12-10: the next holder may be oraculum, working through subagents — it has no Edit tool, so file changes go through Write or a delta child. supervisor-nabl (Codex) for every commit and push in nablarva.
 recommend: Start from eSharp/last-state.md and the private cache's index. Look at live tmux before any send. Commit nothing yourself. What is Majkee's stands at the top of last-state.md — keep it there.
 pointers:
   - ~/unikuklatrix/nablarva/.dev/session/eSharp/last-state.md
@@ -76,9 +76,11 @@ alone, say so in the observations file; if not, say what was missing.
 1. **The per-group page.** `eSharp/last-state.md` is rewritten whole when a group's state changes; each version is
    appended, dated, to Majkee's scratchpad (the append command is in any of the recent turns' pattern: a header line,
    then the page from its `# Last state` heading on). What only he can move stays at its top.
-2. **The audit queue** (§27). The shared auditor (`auditor`, pane `%66`) works only on your POINT, one team at a time.
-   A head asks you by file; you check the request's facts and release (models: `eSharp/_bus/68`, `72`, `77`); the
-   auditor answers the agent that asked and sends you one word. For a build or a logic rail — not a loop or a ceremony.
+2. **The audit queue** (§27, changed by §30). The shared auditor (`auditor`, pane `%66`) takes one audit at a time,
+   released by a team's head **or** by you; whoever releases writes a row in `eSharp/audit-queue.md` first (tracked
+   since 2026-12-10). You keep its rows true. You may also release an audit yourself when a workflow has looped or a
+   seat is stuck — sparingly. Models of a release: `eSharp/_bus/68`, `72`, `77`, `82`. For a build, a logic rail or an
+   unchecked phase — not a loop of a few steps.
 3. **Seams.** What crosses two lines comes to you as one file; you commission it and name who checks it
    (board, section 3; `eSharp/_bus/18.manager.notice.md`).
 4. **Groupless seats' records** are yours to keep, once seat records are in use: the manager, the supervisors, the
@@ -93,11 +95,9 @@ alone, say so in the observations file; if not, say what was missing.
    its builder must know (the queue file has them).
 2. **Row 1 of that queue** — the `pane-look` connection diagnostic: the owner said "take" on 2026-12-08; **not merged,
    not deployed** at card time (checked). It is the owner's step; do not chase it, do report it.
-3. **One audit is running: row 4 of the queue — the `push-gate` candidate**, asked by the germline owner, released
-   2026-12-10 04:26 UTC (`eSharp/_bus/82.manager.point.md`). The auditor answers the owner at
-   `eSharp/_bus/in.germline.2.auditor.return.md` and sends one word into pane `%77`. **Release nothing else until it
-   has returned**; then mark the row in the cache. Expected after it: the Sublime surface's feasibility packet
-   (`sublime-ide-X0-terminal-surface`, head Cartan; it reports to you once per major phase).
+3. **One audit is running: row 4 of `eSharp/audit-queue.md` — the `push-gate` candidate.** Round 1 returned *revise*
+   on 2026-12-10. By Majkee's word (decisions §29) the germline engineer and the auditor loop one to one; the row
+   closes on their line to you. Expected after it: the Sublime surface's feasibility packet.
 4. **Not told yet — the light harvest** (one line in a closing head's ledger `## Carry` section; guides, reposoma
    `0a8f513`): Cartan for the Sublime surface, at its next report. The window line was told (e73).
 5. **Uncommitted in `eSharp/` at 04:28 UTC:** only what POINT e83 names for `supervisor-nabl` — check its RETURN
@@ -229,6 +229,15 @@ Checked at card time where it says "checked"; everything else is as last heard.
   `/germline [name]` (installed on home).
 - **Not used by the manager, known only by name:** the seats `decisionRag` (`%105`) and `memory` (`%78`) in
   `helloWorld` — ask Majkee what they answer before relying on either.
+
+## After the card — Majkee's word of 2026-12-10 (decisions §30), read with `eSharp/BUFFER.manager.2026-12-10.md`
+
+- **A hotfix on trial:** `bash ~/unikuklatrix/nablarva/.dev/session/eSharp/raw/crawl.sh` — read-only; every routed bed's
+  STATUS age and every ledger's open boxes. Run it when you rewrite the page. He asked himself whether such a script
+  is a cage: it stays only if it earns its place.
+- **Watching panes** (context, stuck, waiting) is the window helper's work, not a tool of yours.
+- **A new roster is coming**; do not refresh the board's seat table before it — read live tmux.
+- The buffer holds his four questions about this seat, the answers, and eight things the manager thought were missing.
 
 ## One lesson
 
