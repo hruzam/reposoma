@@ -5,7 +5,7 @@ brand: claude
 seat: head of the session-window line's next session (X3, not yet framed)
 project: nablarva
 root: ~/unikuklatrix/nablarva
-commit: 70fbada (core) — carries this card's pointers (the GLOSS, the partner's TEACH and BUFFER, the reconciled ledger)
+commit: 9940e40 (core) — carries this card's pointers (READMEFIRST, the GLOSS, the partner's revised TEACH and BUFFER with the custody table, the ledger, amendment 1)
 task: Frame and head X3 — one usable bound Claude seat on home, with honest evidence on the final revision of the seat record.
 resume: Majkee starts a fresh Flight where he chooses (Opus for the framing and the first gate; Sonnet Flight for bounded execution once the checks and interfaces are set), then this card's prompt-0. No pane numbers carry over — bind at entry from live tmux.
 model: opus
@@ -23,6 +23,8 @@ pointers:
   - ~/ia-sync/journal.host-cleanup.md · ## HOME — 2026-12-10 · Cartan / supervisor-sync · seat-status glue deployment
   - ~/unikuklatrix/nablarva/.dev/observations/session-window-X2-first-version.flight.2026-12-08.md · ## What this sitting taught
   - ~/unikuklatrix/nablarva/.dev/session/eSharp/_bus/98.lead.return.md
+  - ~/unikuklatrix/nablarva/.dev/session/eSharp/_bus/100.manager.notice.md
+  - ~/unikuklatrix/nablarva/.dev/session/READMEFIRST.session-window.md
 ---
 
 ## prompt-0
@@ -60,8 +62,15 @@ Reconcile the present state read-only and write it, with the time and the way, i
   and a non-author witness — interrupt, crash, `/clear` and restart cost, C11's young record with the relay.
 - Before it: the index pass (seatrec under `ovitmugen`: kit, script register, ARCHITECTURE); a binding launcher for the
   seats Majkee assigns (bind before exec). A fix-or-defer for the nested-CLI and unchecked-native-binding gaps.
-- Not in X3: a Codex runtime producer, a roster listing (Q4 is Majkee's), the reminder clock, office/monitor rollout.
-- The §5 word ("a pane that exists but is not the seat's") goes to the manager before pane-look's owner builds on it.
+- Not executed in X3: a Codex runtime producer (the manager's parallel trial X4, e100), a roster listing (Q4 is
+  Majkee's), the reminder clock, office/monitor rollout. **But X3's head keeps custody** of every deferred item until a
+  named successor accepts it — the BUFFER's table after "Continuity is part of the X3 gate"; **fold it into the
+  ledger's `## Open` rows as the first framing step**, and walk it with the partner before X3 closes.
+- The §5 word is picked: **`cli absent`** (contract amendment 1, X2 `raw/contract.seat-record.amendment-1.2026-12-11.md`)
+  — it lands in the reader and the relay in X3, assayed.
+- **Binds X3 (eSharp e100):** `seatrec_write.py` has one editor at a time and X3 is first — tell the manager, as soon
+  as the framing decides, whether X3 changes it (the fix-or-defer of the two gaps); the trial X4 changes no tracked
+  file under `toolbox/seatrec/`; the contract's holder is this line's head.
 
 # Party (Majkee decides)
 
